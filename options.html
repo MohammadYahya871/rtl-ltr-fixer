@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>RTL/LTR Fixer — Options</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="options-page">
+            <h1>RTL/LTR Fixer Settings</h1>
+
+            <section class="shortcut-card">
+                <h2>Shortcut Settings</h2>
+                <p class="shortcut-hint">
+                    Click an input and press your preferred key combination.
+                </p>
+
+                <div class="shortcut-row">
+                    <label for="specificToggleShortcut"
+                        >Toggle specific mode</label
+                    >
+                    <input
+                        type="text"
+                        id="specificToggleShortcut"
+                        class="shortcut-input"
+                        placeholder="Ctrl+Shift+F"
+                        readonly
+                    />
+                </div>
+
+                <div class="shortcut-row">
+                    <label for="applyDetectedShortcut"
+                        >Apply detected direction</label
+                    >
+                    <input
+                        type="text"
+                        id="applyDetectedShortcut"
+                        class="shortcut-input"
+                        placeholder="F"
+                        readonly
+                    />
+                </div>
+
+                <div class="shortcut-row">
+                    <label for="fixPageShortcut">Fix page now</label>
+                    <input
+                        type="text"
+                        id="fixPageShortcut"
+                        class="shortcut-input"
+                        placeholder="Ctrl+Alt+F"
+                        readonly
+                    />
+                </div>
+
+                <button
+                    id="resetShortcutsBtn"
+                    class="shortcut-reset"
+                    type="button"
+                >
+                    Reset to defaults
+                </button>
+            </section>
+
+            <section class="domain-card">
+                <h2>Domain Exclusions</h2>
+                <p class="domain-hint">
+                    Pages on excluded domains will not be processed by the
+                    extension.
+                </p>
+
+                <div class="add-domain">
+                    <input
+                        type="text"
+                        id="domainInput"
+                        placeholder="example.com"
+                    />
+                    <button id="addBtn">Add</button>
+                </div>
+
+                <ul class="domain-list" id="domainList"></ul>
+            </section>
+        </div>
+
+        <script src="options.js"></script>
+    </body>
+</html>

@@ -1,0 +1,45 @@
+{
+    "manifest_version": 3,
+    "name": "RTL/LTR Text Direction Fixer",
+    "version": "1.0.0",
+    "description": "Automatically fixes mixed RTL/LTR text direction on web pages containing Arabic and English text.",
+    "icons": {
+        "16": "icons/icon16.png",
+        "32": "icons/icon32.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "permissions": [
+        "storage",
+        "activeTab",
+        "scripting",
+        "contextMenus"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "directionDetector.js",
+                "domFixer.js",
+                "specificToggle.js",
+                "content.js"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "action": {
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "32": "icons/icon32.png",
+            "48": "icons/icon48.png"
+        },
+        "default_popup": "popup.html",
+        "default_title": "RTL/LTR Fixer"
+    },
+    "options_page": "options.html"
+}

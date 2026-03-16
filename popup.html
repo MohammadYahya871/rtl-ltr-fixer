@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="popup">
+            <h2>RTL/LTR Fixer</h2>
+
+            <div class="control-row">
+                <label for="enableToggle">Enable Extension</label>
+                <label class="switch">
+                    <input type="checkbox" id="enableToggle" checked />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="control-row">
+                <label for="autoToggle">Auto-detect</label>
+                <label class="switch">
+                    <input type="checkbox" id="autoToggle" checked />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <div class="control-row">
+                <label for="debugToggle">Debug mode</label>
+                <label class="switch">
+                    <input type="checkbox" id="debugToggle" checked />
+                    <span class="slider"></span>
+                </label>
+            </div>
+
+            <button id="fixPageBtn" class="btn-primary">Fix this page</button>
+
+            <div class="footer">
+                <a href="#" id="openOptions">Domain settings</a>
+            </div>
+        </div>
+
+        <script src="popup.js"></script>
+    </body>
+</html>
